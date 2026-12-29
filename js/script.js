@@ -109,6 +109,8 @@ decimalButton.addEventListener("click", () => {
   }
 });
 
+
+// keyboard eventListener
 document.addEventListener("keydown", (event) => {
   const key = event.key;
 
