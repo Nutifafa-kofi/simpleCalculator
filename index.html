@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#171717] min-h-screen flex items-center justify-center">
+    <main class="w-full max-w-sm bg-[#262626] p-5 rounded-2xl shadow-lg">
+      <div class="bg-[#1C1C1C] rounded-xl p-5 mb-5 text-right">
+        <p id="previousDisplay" class="text-gray-400 text-sm mb-2">0</p>
+        <h1 id="currentDisplay" class="text-white text-4xl font-semibold">0</h1>
+      </div>
+
+      <div class="grid grid-cols-4 gap-3">
+        <button
+          data-action="clear"
+          class="bg-gray-600 text-white p-4 rounded-xl"
+        >
+          AC
+        </button>
+        <button
+          data-action="delete"
+          class="bg-gray-600 text-white p-4 rounded-xl"
+        >
+          DEL
+        </button>
+        <button class="bg-gray-600 text-white p-4 rounded-xl">%</button>
+        <button
+          data-operator="/"
+          class="bg-amber-500 text-white text-2xl font-semibold p-4 rounded-xl hover:bg-amber-600 cursor-pointer"
+        >
+          ÷
+        </button>
+
+        <button
+          data-number="7"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          7
+        </button>
+        <button
+          data-number="8"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          8
+        </button>
+        <button
+          data-number="9"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          9
+        </button>
+        <button
+          data-operator="*"
+          class="bg-amber-500 text-white text-2xl font-semibold p-4 rounded-xl hover:bg-amber-600 cursor-pointer"
+        >
+          ×
+        </button>
+
+        <button
+          data-number="4"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          4
+        </button>
+        <button
+          data-number="5"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          5
+        </button>
+        <button
+          data-number="6"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          6
+        </button>
+        <button
+          data-operator="-"
+          class="bg-amber-500 text-white text-2xl font-semibold p-4 rounded-xl hover:bg-amber-600 cursor-pointer"
+        >
+          −
+        </button>
+
+        <button
+          data-number="1"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          1
+        </button>
+        <button
+          data-number="2"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          2
+        </button>
+        <button
+          data-number="3"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          3
+        </button>
+        <button
+          data-operator="+"
+          class="bg-amber-500 text-white text-2xl font-semibold p-4 rounded-xl hover:bg-amber-600 cursor-pointer"
+        >
+          +
+        </button>
+
+        <button
+          data-number="0"
+          class="bg-[#404040] text-white p-4 rounded-xl col-span-3 hover:bg-gray-500 cursor-pointer"
+        >
+          0
+        </button>
+        <button
+          data-action="decimal"
+          class="bg-[#404040] text-white p-4 rounded-xl hover:bg-gray-500 cursor-pointer"
+        >
+          .
+        </button>
+        <button
+          data-action="calculate"
+          class="bg-amber-500 text-white text-2xl font-semibold p-4 rounded-xl col-span-4 hover:bg-amber-600 cursor-pointer"
+        >
+          =
+        </button>
+      </div>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
